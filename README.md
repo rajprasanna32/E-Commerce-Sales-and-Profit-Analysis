@@ -1,7 +1,8 @@
-# E-Commerce-Sales-and-Profit-Analysis
-This project analyzes e-commerce sales data using Python, SQL and Power BI to understand sales and profit performance.
+<img width="1321" height="740" alt="Screenshot 2026-12-27 202654" src="https://github.com/user-attachments/assets/9b871be3-549e-4b8a-9bd5-e3570f4e52b5" />
 
-It studies 1,000 orders from 2025 across cities, product categories, customer segments and payment methods.
+
+## E-Commerce-Sales-and-Profit-Analysis
+
 ## Objectives
 Analyze sales and profit performance.
 Identify top products, categories and cities.
